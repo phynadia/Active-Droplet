@@ -11,7 +11,7 @@ parameters and global variables: global.h
 
 Time integration: etdRK-2 method (etd_rk2.cu).
 
-The program involves calculations for nonreciprocal Cahn-Hilliard-Navier-Stokes (NRCHNS) equations.
+The program involves calculations for coupled Cahn-Hilliard-Navier-Stokes equations for two scalar phase-fields $\phi$ and $\psi$, which are coupled to the velocity field $u$ via Navier-Stokes equations.
 
 The program uses cuFFT library provided by NVIDIA GPU machines.
 
