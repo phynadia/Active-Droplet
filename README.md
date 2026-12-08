@@ -6,6 +6,8 @@ Institute: Institute of Scientific Computing, TU Dresden, Germany.
 
 DNSs of coupled Cahn-Hilliard-Navier-Stokes equations using pseudospectral method.
 
+cite at Activity-induced droplet propulsion and multifractality, Nadia Bihari Padhan and Rahul Pandit, Phys. Rev. Research (Letter), 5, L032013 (2023).
+
 main program: main.cu, 
 parameters and global variables: global.h 
 
